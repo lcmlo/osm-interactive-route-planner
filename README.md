@@ -6,6 +6,9 @@ Este projeto consiste no desenvolvimento de uma aplicação web interativa que p
 
 A aplicação integra várias **APIs REST externas** para cálculo de rotas, geocodificação e pesquisa de pontos de interesse, sendo desenvolvida com foco na **arquitetura MVC**, modularidade e boas práticas de engenharia de software.
 
+<img width="3775" height="1639" alt="image" src="https://github.com/user-attachments/assets/2c64ec20-6a86-4678-aba0-a2a7e154fb08" />
+
+
 ---
 
 ## Arquitetura
